@@ -12,6 +12,7 @@
 | [`lab9-10`](https://github.com/cereteumaxim/LABSSO/tree/lab9-10/lab9-10) | System calls: strace on Linux, a new `trace` system call in xv6 | `syscalls.c`, `trace.c`, `trace.patch`, `sysinfo.c`, `sysinfo.h`, `sysinfo.patch`, `Makefile` |
 | [`lab11-12`](https://github.com/cereteumaxim/LABSSO/tree/lab11-12/lab11-12) | Race conditions, semaphores, producer/consumer, readers/writers and deadlock (Linux) | `race.c`, `mutex.c`, `sem.c`, `order.c`, `parking.c`, `atomic.c`, `prodcons.c`, `condvar.c`, `readers.c`, `deadlock.c` |
 | [`lab13-14`](https://github.com/cereteumaxim/LABSSO/tree/lab13-14/lab13-14) | Semaphores in the xv6 kernel: `sem_init`, `sem_down`, `sem_up` (and `sem_trydown`) | `sem.c`, `semtest.c`, `mix.c`, `semtry.c`, `lab13.patch`, `Makefile` |
+| [`lab17-18`](https://github.com/cereteumaxim/LABSSO/tree/lab17-18/lab17-18) | Threads share memory and race (Linux), a user-level thread switch (xv6) | `fire.c`, `fire4.c`, `uthread.c`, `uthread_switch.S`, `lab18.patch`, `Makefile` |
 
 Each folder contains the code and the lab report (`.docx`).
 
@@ -34,5 +35,11 @@ Lab 13 is on the branch [`lab13-14`](https://github.com/cereteumaxim/LABSSO/tree
 with its report `Lab13_CereteuMaxim_FAF-243.docx`. `sem.c` goes in `xv6-riscv/kernel/`, the other `.c` files in
 `xv6-riscv/user/`; `lab13.patch` contains all the changes (apply with `git apply` inside `xv6-riscv/`) and
 `Makefile` is the resulting xv6 Makefile.
+
+Labs 17 and 18 are on the branch [`lab17-18`](https://github.com/cereteumaxim/LABSSO/tree/lab17-18), in the folder `lab17-18/`,
+with one report per lab (`lab17/Lab17_CereteuMaxim_FAF-243.docx`, `lab18/Lab18_CereteuMaxim_FAF-243.docx`).
+Build the Lab 17 programs with `gcc -Wall -Wextra -pthread -o fire fire.c` (same for `fire4.c`). For Lab 18,
+`uthread.c` and `uthread_switch.S` go in `xv6-riscv/user/`; `lab18.patch` contains all the changes (apply with
+`git apply` inside `xv6-riscv/`) and `Makefile` is the resulting xv6 Makefile.
 
 The branches `lab1-2`, `lab3-4` and `lab5-6` hold the original report uploads.
